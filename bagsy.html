@@ -546,7 +546,9 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 
 <style>
 .bg-ph{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,3vw,44px);padding:clamp(28px,5vw,72px) clamp(20px,6vw,96px);border-radius:12px;background:radial-gradient(120% 90% at 50% 0%,rgba(255,197,61,.30),rgba(255,197,61,.06) 60%,transparent),#1B1A16;border:1px solid var(--line)}
-.bg-ph img{display:block;width:100%;height:auto;border-radius:clamp(14px,2.2vw,30px)!important;border:0!important;box-shadow:0 18px 40px rgba(0,0,0,.35);cursor:zoom-in}
+.bg-dev{position:relative;padding:clamp(5px,.6vw,8px);border-radius:clamp(26px,3.4vw,46px);background:linear-gradient(150deg,#4a4c50 0%,#151618 22%,#0b0b0c 60%,#2b2c2f 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 1px rgba(0,0,0,.6),0 30px 60px -24px rgba(0,0,0,.7)}
+.bg-dev::after{content:"";position:absolute;left:50%;top:calc(clamp(5px,.6vw,8px) + 1.2%);transform:translateX(-50%);width:30%;height:4%;border-radius:999px;background:#000;pointer-events:none}
+.bg-ph img{display:block;width:100%;height:auto;border-radius:clamp(21px,2.8vw,38px)!important;border:0!important;cursor:zoom-in}
 .bg-ph figure{margin:0;display:flex;flex-direction:column;gap:12px}
 .bg-ph figcaption{font-size:13px;line-height:1.5;color:var(--muted)}
 .bg-ph figcaption strong{color:var(--ink);font-weight:600}
@@ -564,6 +566,23 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 .bg-two h3{margin:0 0 10px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .bg-two ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--ink)}
 @media (max-width:700px){.bg-ph{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 20px;border-radius:12px}.bg-ph figure{scroll-snap-align:center}.bg-wrong,.bg-two{grid-template-columns:1fr}}
+</style>
+<style id="rhythm">
+/* one rhythm for every case study: same space above each heading, no stray dividers inside the story */
+html body article section[data-story].snap.prose{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].snap.prose.pr-end{padding-bottom:56px!important}
+html body article section[data-story].snap.prose>.pr-h:first-child{margin-top:0!important}
+html body article section[data-story].jx,html body article section[data-story].her{border-top:0!important;margin-top:72px!important;padding-top:0!important}
+html body article section[data-story].jx>h2,html body article section[data-story].jx .pr-h{margin-top:0!important}
+html body article section[data-story].pr-media{margin-top:48px!important}
+html body article section[data-story].cq{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].bg-strip{margin-top:40px!important}
+@media (max-width:700px){
+html body article section[data-story].snap.prose{padding-top:56px!important}
+html body article section[data-story].jx,html body article section[data-story].her{margin-top:56px!important}
+html body article section[data-story].cq{padding-top:56px!important}
+html body article section[data-story].pr-media{margin-top:40px!important}
+}
 </style>
 </head>
 <body>
@@ -589,9 +608,9 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 
 <section class="snap" style="padding: 20px">
 <div class="bg-ph">
-<figure><img src="/assets/bagsy-trips.jpg" alt="Trips tab: an upcoming trip to Tenerife with savings progress and an invite for a partner" width="780" height="1688" data-zoom><figcaption><strong>Trips.</strong> How you’re doing at a glance.</figcaption></figure>
-<figure><img src="/assets/bagsy-trip.jpg" alt="A trip with its scene, the total saved, an invite code and each person’s parts" width="780" height="1688" data-zoom><figcaption><strong>A trip.</strong> Who’s covering what, and whether you’re on track.</figcaption></figure>
-<figure><img src="/assets/bagsy-find-ideas.jpg" alt="Holiday finder idea card: Madeira for £567 each, with a budget bar and a monthly saving" width="780" height="1688" data-zoom><figcaption><strong>Ideas.</strong> Real fares, a monthly saving, one screen.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-trips.jpg" alt="Trips tab: an upcoming trip to Tenerife with savings progress and two payday check-ins" width="780" height="1688" data-zoom></div><figcaption><strong>Trips.</strong> How you’re doing at a glance.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-trip.jpg" alt="A trip with its scene, the total saved and what each person has bagsied" width="780" height="1688" data-zoom></div><figcaption><strong>A trip.</strong> Who’s covering what, and whether you’re on track.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-find-ideas.jpg" alt="Holiday finder idea card: Madeira for £567 each, with a budget bar and a monthly saving" width="780" height="1688" data-zoom></div><figcaption><strong>Ideas.</strong> Real fares, a monthly saving, one screen.</figcaption></figure>
 </div>
 </section>
 
@@ -613,11 +632,11 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 <ol class="pr-steps"><li><h3>Plan alone, then invite</h3><p>One person can plan the whole trip in a couple of minutes before anyone else joins.</p></li><li><h3>Parts, not a pot</h3><p>Each part has an owner, a cost and a due date, so “are we on track?” has a real answer.</p></li><li><h3>A nudge on payday</h3><p>“Did £100 go in?” One tap to confirm, and your partner sees it straight away.</p></li></ol>
 </section>
 
-<section data-story class="snap" style="padding: 8px 20px 20px">
+<section data-story class="snap bg-strip" style="padding: 8px 20px 0">
 <div class="bg-ph">
-<figure><img src="/assets/bagsy-plan-parts.jpg" alt="New trip, step 2: choosing the parts a trip needs, with a rough cost for each" width="780" height="1688" loading="lazy" data-zoom><figcaption><strong>Parts.</strong> Pick what the trip needs and a rough cost.</figcaption></figure>
-<figure><img src="/assets/bagsy-plan-who.jpg" alt="New trip, step 3: choosing who covers each part and when it’s needed" width="780" height="1688" loading="lazy" data-zoom><figcaption><strong>Who’s bagsying what.</strong> Me, them, or split it.</figcaption></figure>
-<figure><img src="/assets/bagsy-people.jpg" alt="Each person’s parts with what they’ve saved, and a note that Bagsy never moves money" width="780" height="1688" loading="lazy" data-zoom><figcaption><strong>Honest about money.</strong> “Bagsy never moves money” sits under every list.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-plan-parts.jpg" alt="New trip, step 2: choosing the parts a trip needs, with a rough cost for each" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Parts.</strong> Pick what the trip needs and a rough cost.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-plan-who.jpg" alt="New trip, step 3: choosing who covers each part and when it’s needed" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Who’s bagsying what.</strong> Me, them, or split it.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-people.jpg" alt="Each person’s parts with what they’ve saved, and a note that Bagsy never moves money" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Honest about money.</strong> “Bagsy never moves money” sits under every list.</figcaption></figure>
 </div>
 </section>
 
@@ -634,11 +653,11 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 <ol class="pr-steps"><li><h3>AI for judgement, real data for prices</h3><p>The holiday finder uses AI to pick places that suit the season and budget, and takes flight prices from real fare data. Booking always hands off to the provider. In a money app, one invented price costs you trust.</p></li><li><h3>Surprise trips never show the cost</h3><p>You can plan a trip in secret, send a “save the date”, then reveal it. The person being surprised only ever sees the place and the dates. It’s a gift, and the price would spoil it.</p></li><li><h3>Every idea fits one screen</h3><p>Dates first, then the total, the budget bar and the monthly saving, without scrolling. You’re comparing places on a phone, and scrolling each card loses the comparison.</p></li><li><h3>Trip types, not continents</h3><p>Each trip gets a soft 3D scene for the kind of trip it is (coast, city, snow) rather than a map or a landmark. It says how a trip will feel, works anywhere and never gets a city wrong.</p></li><li><h3>Bags instead of faces</h3><p>People pick a luggage character instead of a photo. AI’s first versions sat the bags in pastel circles; I took the circles away and made the bags bigger. You bagsy a bag.</p></li></ol>
 </section>
 
-<section data-story class="snap" style="padding: 8px 20px 20px; display: grid; gap: 20px">
+<section data-story class="snap bg-strip" style="padding: 8px 20px 0; display: grid; gap: 20px">
 <div class="bg-ph">
-<figure><img src="/assets/bagsy-find-ask.jpg" alt="Find a trip: scene tiles for the kind of trip, a budget and a tap-to-change sentence" width="780" height="1688" loading="lazy" data-zoom><figcaption><strong>Ask.</strong> A feeling and a budget. The monthly saving updates as you type.</figcaption></figure>
-<figure><img src="/assets/bagsy-find-busy.jpg" alt="Finding ideas: a checklist of the steps being taken" width="780" height="1688" loading="lazy" data-zoom><figcaption><strong>Wait.</strong> About 20 seconds of real work, shown as the steps it’s taking.</figcaption></figure>
-<figure><img src="/assets/bagsy-find-ideas.jpg" alt="An idea card showing dates, total, budget bar and actions" width="780" height="1688" loading="lazy" data-zoom><figcaption><strong>Choose.</strong> Labelled estimates, and booking hands off to the provider.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-find-ask.jpg" alt="Find a trip: scene tiles for the kind of trip, a budget and a tap-to-change sentence" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Ask.</strong> A feeling and a budget. The monthly saving updates as you type.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-find-busy.jpg" alt="Finding ideas: a checklist of the steps being taken" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Wait.</strong> About 20 seconds of real work, shown as the steps it’s taking.</figcaption></figure>
+<figure><div class="bg-dev"><img src="/assets/bagsy-find-ideas.jpg" alt="An idea card showing dates, total, budget bar and actions" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Choose.</strong> Labelled estimates, and booking hands off to the provider.</figcaption></figure>
 </div>
 <figure class="bg-wide" style="max-width:680px;width:100%;margin:0 auto"><img src="/assets/bagsy-scenes.jpg" alt="Eight soft 3D scenes: coast, city, mountains, countryside, tropical, desert, snow and lakes" width="1186" height="832" loading="lazy" data-zoom><figcaption style="font-size:13px;color:var(--muted)"><strong style="color:var(--ink)">Eight trip-type scenes</strong>, made with an image model to match the 3D icons.</figcaption></figure>
 </section>

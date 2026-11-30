@@ -737,6 +737,23 @@ nav.blk.nx-fl{--bg:#1B2230!important;--panel:#1B2230!important;--ink:#F2EFE6!imp
 nav.blk.nx-fl a{color:#F2EFE6!important}
 </style>
 
+<style id="rhythm">
+/* one rhythm for every case study: same space above each heading, no stray dividers inside the story */
+html body article section[data-story].snap.prose{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].snap.prose.pr-end{padding-bottom:56px!important}
+html body article section[data-story].snap.prose>.pr-h:first-child{margin-top:0!important}
+html body article section[data-story].jx,html body article section[data-story].her{border-top:0!important;margin-top:72px!important;padding-top:0!important}
+html body article section[data-story].jx>h2,html body article section[data-story].jx .pr-h{margin-top:0!important}
+html body article section[data-story].pr-media{margin-top:48px!important}
+html body article section[data-story].cq{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].bg-strip{margin-top:40px!important}
+@media (max-width:700px){
+html body article section[data-story].snap.prose{padding-top:56px!important}
+html body article section[data-story].jx,html body article section[data-story].her{margin-top:56px!important}
+html body article section[data-story].cq{padding-top:56px!important}
+html body article section[data-story].pr-media{margin-top:40px!important}
+}
+</style>
 </head>
 <body>
 <div id="dc-root"></div>

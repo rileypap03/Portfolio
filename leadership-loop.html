@@ -545,6 +545,30 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 </style>
 
 <style>nav.blk.nx-bag{--bg:#22408C!important;--panel:#22408C!important;--ink:#F2EFE6!important;--muted:rgba(242,239,230,.72)!important;--line:rgba(255,255,255,.12)!important;--accent:#FFC53D!important;--accent2:#FFC53D!important;color:#F2EFE6!important}nav.blk.nx-bag a{color:#F2EFE6!important}</style>
+<style>
+.ll-figs{display:grid;gap:40px;margin:28px 0 8px}
+.ll-fig{margin:0;padding:0!important;display:flex;flex-direction:column;gap:12px}
+.ll-fig picture,.ll-fig img{display:block;width:100%;height:auto}
+.ll-fig img{cursor:zoom-in;background:#fff}
+section.snap .fig picture{display:block}
+</style>
+<style id="rhythm">
+/* one rhythm for every case study: same space above each heading, no stray dividers inside the story */
+html body article section[data-story].snap.prose{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].snap.prose.pr-end{padding-bottom:56px!important}
+html body article section[data-story].snap.prose>.pr-h:first-child{margin-top:0!important}
+html body article section[data-story].jx,html body article section[data-story].her{border-top:0!important;margin-top:72px!important;padding-top:0!important}
+html body article section[data-story].jx>h2,html body article section[data-story].jx .pr-h{margin-top:0!important}
+html body article section[data-story].pr-media{margin-top:48px!important}
+html body article section[data-story].cq{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].bg-strip{margin-top:40px!important}
+@media (max-width:700px){
+html body article section[data-story].snap.prose{padding-top:56px!important}
+html body article section[data-story].jx,html body article section[data-story].her{margin-top:56px!important}
+html body article section[data-story].cq{padding-top:56px!important}
+html body article section[data-story].pr-media{margin-top:40px!important}
+}
+</style>
 </head>
 <body>
 <div id="dc-root"></div>
@@ -569,7 +593,7 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 
 <section class="snap" style="padding: 20px">
 <figure class="fig" style="padding: 0">
-<img class="shot" src="/assets/ll-before-tab.jpg" alt="Alex Morgan’s page, Before your next 1:1 tab: what the manager said they’d do, what Alex said they’d do, what’s on Alex’s mind and what’s worth celebrating" width="1600" height="1200">
+<picture><source media="(max-width: 700px)" srcset="/assets/ll-before-tab-m.jpg" width="840" height="1264"><img class="shot" src="/assets/ll-before-tab.jpg" alt="Alex Morgan’s page, Before your next 1:1 tab: what the manager said they’d do, what Alex said they’d do, what’s on Alex’s mind and what’s worth celebrating" width="1600" height="1200"></picture>
 <figcaption>Before a 1:1: your promises first, then theirs, what’s on their mind and what’s worth celebrating. Made-up data.</figcaption>
 </figure>
 </section>
@@ -594,16 +618,14 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 <ul class="pr-list"><li><strong>Employee-led.</strong> The 1:1 belongs to the person; the tool is a memory aid, never an agenda.</li><li><strong>Coaching, not evaluating.</strong> No ratings, rankings or verdicts.</li><li><strong>Trust through accuracy.</strong> Every point links to what was said.</li><li><strong>Accountability both ways.</strong> The manager’s promises are tracked too, and shown first.</li><li><strong>Care with personal information.</strong> Only the practical, work-related point is kept, never the reason.</li></ul>
 </section>
 
-<section data-story class="snap" aria-labelledby="wk-h" style="border-top: 1px solid var(--line)">
-<h2 id="wk-h" class="pr-h" style="padding: 32px 20px 8px">One page, three moments</h2>
-<p class="re-p">Each person gets one page, organised around when a manager actually opens it: before a 1:1, after one, and at review time.</p>
-<div style="padding: 0 20px 20px; display: grid; gap: 20px">
-<figure class="fig" style="padding: 0"><img class="shot" src="/assets/ll-promises.jpg" alt="Two panels: what the manager said they’d do and what Alex said they’d do, each with a status and a Why? link" width="1692" height="566" loading="lazy"><figcaption><strong>Promises both ways.</strong> Yours sit first. Each has a “Why?” with the exact quote and date it came from.</figcaption></figure>
-<figure class="fig" style="padding: 0"><img class="shot" src="/assets/ll-leftout.jpg" alt="Left out on purpose: a personal matter the person asked not to go into, and a comment about a colleague who wasn’t there" width="1688" height="304" loading="lazy"><figcaption><strong>After a 1:1.</strong> Changes are suggested in the chat and only saved when the manager approves. What was left out on purpose is listed, so the privacy rules are visible.</figcaption></figure>
-</div>
-<div class="cols cols-2" style="background: var(--line); border-top: 1px solid var(--line)">
-<figure class="fig"><img class="shot" src="/assets/ll-goals.jpg" style="aspect-ratio:auto" alt="Goals over 2026: a timeline of five goals showing steps done and a line for today" width="1688" height="958" loading="lazy"><figcaption><strong>Their year.</strong> Steps, not percentages, a line for today and no red. The official figure stays in the company’s goals tool.</figcaption></figure>
-<figure class="fig"><img class="shot" src="/assets/ll-others.jpg" style="aspect-ratio:auto" alt="Feedback from colleagues grouped under something Alex wants to grow, with an empty state suggesting what would belong under the next aim" width="1688" height="974" loading="lazy"><figcaption><strong>In others’ words.</strong> Feedback grouped under what the person wants to grow. To celebrate, not to score.</figcaption></figure>
+<section data-story class="snap prose" aria-labelledby="mo-h">
+<h2 id="mo-h" class="pr-h">One page, three moments</h2>
+<p>Each person gets one page, organised around when a manager actually opens it: before a 1:1, after one, and at review time.</p>
+<div class="ll-figs">
+<figure class="fig ll-fig"><picture><source media="(max-width: 700px)" srcset="/assets/ll-promises-m.jpg" width="840" height="1224"><img class="shot" src="/assets/ll-promises.jpg" alt="Two panels: what the manager said they’d do and what Alex said they’d do, each with a status and a Why? link" width="1520" height="1140" loading="lazy"></picture><figcaption><strong>Before: promises both ways.</strong> Yours sit first. Each has a “Why?” with the exact quote and date it came from.</figcaption></figure>
+<figure class="fig ll-fig"><picture><source media="(max-width: 700px)" srcset="/assets/ll-after-m.jpg" width="840" height="1243"><img class="shot" src="/assets/ll-after.jpg" alt="After a 1:1: nothing waiting for approval, and two things left out on purpose with the reason for each" width="1520" height="958" loading="lazy"></picture><figcaption><strong>After: you approve every change.</strong> Updates are suggested in the chat and saved only when you approve. What was left out on purpose is listed, so the privacy rules are visible.</figcaption></figure>
+<figure class="fig ll-fig"><picture><source media="(max-width: 700px)" srcset="/assets/ll-goals-m.jpg" width="840" height="1022"><img class="shot" src="/assets/ll-goals.jpg" alt="Goals over 2026: five goals on a timeline, showing steps done and a line for today" width="1520" height="1022" loading="lazy"></picture><figcaption><strong>Their year: steps, not percentages.</strong> A line for today and no red. The official figure stays in the company’s goals tool.</figcaption></figure>
+<figure class="fig ll-fig"><picture><source media="(max-width: 700px)" srcset="/assets/ll-others-m.jpg" width="840" height="1118"><img class="shot" src="/assets/ll-others.jpg" alt="Feedback from colleagues grouped under something Alex wants to grow, with an empty state for the next aim" width="1520" height="1037" loading="lazy"></picture><figcaption><strong>In others’ words.</strong> Feedback grouped under what the person wants to grow. To celebrate, not to score.</figcaption></figure>
 </div>
 </section>
 
