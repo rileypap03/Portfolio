@@ -585,6 +585,40 @@ html body article section[data-story].cq{padding-top:56px!important}
 html body article section[data-story].pr-media{margin-top:40px!important}
 }
 </style>
+<style id="fan">
+/* fan of three phones */
+.fan{position:relative;display:flex;justify-content:center;align-items:flex-start;padding:48px 0 0;overflow:hidden}
+.fan .fp{position:relative;flex:none;width:var(--fw);--fw:clamp(150px,17vw,230px);padding:calc(var(--fw)*.032);border-radius:calc(var(--fw)*.17);background:linear-gradient(150deg,#4a4c50 0%,#151618 22%,#0b0b0c 60%,#2b2c2f 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 1px rgba(0,0,0,.6),0 40px 70px -30px rgba(0,0,0,.85)}
+.fan .fp img{display:block;width:100%;border-radius:calc(var(--fw)*.14)}
+.fan .fp{background:linear-gradient(150deg,#4a4c50 0%,#151618 22%,#0b0b0c 60%,#2b2c2f 100%);overflow:hidden}
+.fan .fp::after{content:"";position:absolute;left:50%;top:calc(var(--fw)*.065);transform:translateX(-50%);width:calc(var(--fw)*.2);height:calc(var(--fw)*.045);border-radius:999px;background:#000;z-index:2;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.fan .fp img{background:#0a0a0b}
+.fan .fp.a{transform:translateX(18%) translateY(36px) rotate(-8deg);z-index:1;filter:brightness(.82)}
+.fan .fp.b{z-index:2;--fw:clamp(164px,19vw,252px)}
+.fan .fp.c{transform:translateX(-18%) translateY(36px) rotate(8deg);z-index:1;filter:brightness(.82)}
+.fan-cap{display:flex;justify-content:center;gap:clamp(24px,6vw,96px);padding:16px 0 0;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;color:#A29E92}
+.fan-cap span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:var(--d,#A29E92)}
+@media (max-width:700px){ .fan .fp{--fw:34vw} }
+@media (max-width:700px){ .fan .fp.b{--fw:38vw} }
+@media (max-width:700px){ .fan{padding-top:32px} }
+html body .fan{padding:44px 0 8px!important;overflow:visible!important}
+html body .fan .fp.a{transform:translateY(7%) rotate(-7deg) scale(.92)!important;margin-right:calc(var(--fw)*-.2);filter:brightness(.9)!important}
+html body .fan .fp.c{transform:translateY(7%) rotate(7deg) scale(.92)!important;margin-left:calc(var(--fw)*-.2);filter:brightness(.9)!important}
+html body .fan-cap{display:grid!important;grid-template-columns:repeat(3,calc(var(--fw)*.8));justify-content:center;gap:0!important;padding:28px 0 0!important;text-align:center}
+html body .fan-cap span{display:flex;align-items:center;justify-content:center;gap:0}
+@media (max-width:700px){ html body .fan-cap{font-size:11px!important} }
+html body .fan-cap span:not([style])::before{display:none!important}
+@media (max-width:700px){ html body .fan-cap span::before{display:none!important} }
+@media (max-width:700px){ html body .fan-cap{line-height:1.35} }
+html body .fan .fp img{aspect-ratio:9/19.5;object-fit:cover;object-position:top;height:auto}
+html body .fan-cap span::before{display:none!important}
+html body .fan-cap{color:#A29E92}
+@media (max-width:700px){ html body .fan-cap{grid-template-columns:repeat(3,minmax(0,calc(var(--fw)*.98)))!important;column-gap:10px!important;line-height:1.35} }
+html body .fanw{--fw:clamp(170px,17vw,240px)}
+html body .fanw{overflow:hidden;padding-bottom:8px}
+@media (max-width:700px){ html body .fanw{--fw:30vw} }
+html body .fan .fp img{border-radius:calc(var(--fw)*.14)!important;border:0!important}
+</style>
 </head>
 <body>
 <div id="dc-root"></div>
@@ -608,11 +642,7 @@ html body article section[data-story].pr-media{margin-top:40px!important}
 </section>
 
 <section class="snap" style="padding: 20px">
-<div class="bg-ph">
-<figure><div class="bg-dev"><img src="/assets/bagsy-trips.jpg" alt="Trips tab: an upcoming trip to Tenerife with savings progress and two payday check-ins" width="780" height="1688" data-zoom></div><figcaption><strong>Trips.</strong> How you’re doing at a glance.</figcaption></figure>
-<figure><div class="bg-dev"><img src="/assets/bagsy-trip.jpg" alt="A trip with its scene, the total saved and what each person has bagsied" width="780" height="1688" data-zoom></div><figcaption><strong>A trip.</strong> Who’s covering what, and whether you’re on track.</figcaption></figure>
-<figure><div class="bg-dev"><img src="/assets/bagsy-find-ideas.jpg" alt="Holiday finder idea card: Madeira for £567 each, with a budget bar and a monthly saving" width="780" height="1688" data-zoom></div><figcaption><strong>Ideas.</strong> Real fares, a monthly saving, one screen.</figcaption></figure>
-</div>
+<div class="fanw"><div class="fan"><div class="fp a"><img data-pix src="/assets/bagsy-trips.jpg" alt="Trips tab: an upcoming trip to Tenerife with savings progress and two payday check-ins" width="780" height="1688" data-zoom></div><div class="fp b"><img data-pix src="/assets/bagsy-trip.jpg" alt="A trip with its scene, the total saved and what each person has bagsied" width="780" height="1688" data-zoom></div><div class="fp c"><img data-pix src="/assets/bagsy-find-ideas.jpg" alt="Holiday finder idea card: Madeira for £567 each, with a budget bar and a monthly saving" width="780" height="1688" data-zoom></div></div><div class="fan-cap"><span>Trips</span><span>A trip</span><span>Ideas</span></div></div>
 </section>
 
 <section class="snp" aria-labelledby="snp-h">
@@ -634,11 +664,7 @@ html body article section[data-story].pr-media{margin-top:40px!important}
 </section>
 
 <section data-story class="snap bg-strip" style="padding: 8px 20px 0">
-<div class="bg-ph">
-<figure><div class="bg-dev"><img src="/assets/bagsy-plan-parts.jpg" alt="New trip, step 2: choosing the parts a trip needs, with a rough cost for each" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Parts.</strong> Pick what the trip needs and a rough cost.</figcaption></figure>
-<figure><div class="bg-dev"><img src="/assets/bagsy-plan-who.jpg" alt="New trip, step 3: choosing who covers each part and when it’s needed" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Who’s bagsying what.</strong> Me, them, or split it.</figcaption></figure>
-<figure><div class="bg-dev"><img src="/assets/bagsy-people.jpg" alt="Each person’s parts with what they’ve saved, and a note that Bagsy never moves money" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Honest about money.</strong> “Bagsy never moves money” sits under every list.</figcaption></figure>
-</div>
+<div class="fanw"><div class="fan"><div class="fp a"><img data-pix src="/assets/bagsy-plan-parts.jpg" alt="New trip, step 2: choosing the parts a trip needs, with a rough cost for each" width="780" height="1688" loading="lazy" data-zoom></div><div class="fp b"><img data-pix src="/assets/bagsy-plan-who.jpg" alt="New trip, step 3: choosing who covers each part and when it’s needed" width="780" height="1688" loading="lazy" data-zoom></div><div class="fp c"><img data-pix src="/assets/bagsy-people.jpg" alt="Each person’s parts with what they’ve saved, and a note that Bagsy never moves money" width="780" height="1688" loading="lazy" data-zoom></div></div><div class="fan-cap"><span>Parts</span><span>Who’s bagsying what</span><span>Honest about money</span></div></div>
 </section>
 
 <section data-story class="snap prose" aria-labelledby="hw-h">
@@ -655,25 +681,7 @@ html body article section[data-story].pr-media{margin-top:40px!important}
 </section>
 
 <section data-story class="snap bg-strip" style="padding: 8px 20px 0; display: grid; gap: 20px">
-<div class="bg-ph">
-<figure><div class="bg-dev"><img src="/assets/bagsy-find-ask.jpg" alt="Find a trip: scene tiles for the kind of trip, a budget and a tap-to-change sentence" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Ask.</strong> A feeling and a budget. The monthly saving updates as you type.</figcaption></figure>
-<figure><div class="bg-dev"><img src="/assets/bagsy-find-busy.jpg" alt="Finding ideas: a checklist of the steps being taken" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Wait.</strong> About 20 seconds of real work, shown as the steps it’s taking.</figcaption></figure>
-<figure><div class="bg-dev"><img src="/assets/bagsy-find-ideas.jpg" alt="An idea card showing dates, total, budget bar and actions" width="780" height="1688" loading="lazy" data-zoom></div><figcaption><strong>Choose.</strong> Labelled estimates, and booking hands off to the provider.</figcaption></figure>
-</div>
-<figure class="bg-wide" style="max-width:680px;width:100%;margin:0 auto"><img src="/assets/bagsy-scenes.jpg" alt="Eight soft 3D scenes: coast, city, mountains, countryside, tropical, desert, snow and lakes" width="1186" height="832" loading="lazy" data-zoom><figcaption style="font-size:13px;color:var(--muted)"><strong style="color:var(--ink)">Eight trip-type scenes</strong>, made with an image model to match the 3D icons.</figcaption></figure>
-</section>
-
-<section data-story class="snap prose" aria-labelledby="wr-h">
-<h2 id="wr-h" class="pr-h">Where AI got it wrong</h2>
-<p>Shipping fast with AI doesn’t mean accepting its first answer. Each of these needed a human eye on a real phone.</p>
-<div class="bg-wrong">
-<div><h3>Only 2 of 8 flight prices came back</h3><p><b>Problem</b>Return fares alone were too sparse to price most places.</p><p><b>Fix</b>Pairing one-way fares lifted it to about 3 in 5, with estimates clearly labelled.</p></div>
-<div><h3>“Cluttered and hard to scan”</h3><p><b>Problem</b>Three columns of icons, amounts and notes on each idea.</p><p><b>Fix</b>One total, one bar, three plain rows.</p></div>
-<div><h3>Prices in dollars</h3><p><b>Problem</b>“Check flights” opened the booking site in US dollars.</p><p><b>Fix</b>Links now open in pounds.</p></div>
-<div><h3>A heart with no meaning</h3><p><b>Problem</b>A “favourite” button that didn’t go anywhere.</p><p><b>Fix</b>Replaced with “Send to Ines”, which says what it does.</p></div>
-<div><h3>The status bar stuck on yellow</h3><p><b>Problem</b>A 1-pixel colour strip that iOS ignored.</p><p><b>Fix</b>After my screenshot, a strip big enough for iOS to pick up.</p></div>
-<div><h3>A floating suitcase</h3><p><b>Problem</b>A decorative bag hopping in mid-air on the waiting screen.</p><p><b>Fix</b>I asked whether it earned its place. It didn’t, so it went.</p></div>
-</div>
+<div class="fanw"><div class="fan"><div class="fp a"><img data-pix src="/assets/bagsy-find-ask.jpg" alt="Find a trip: scene tiles for the kind of trip, a budget and a tap-to-change sentence" width="780" height="1688" loading="lazy" data-zoom></div><div class="fp b"><img data-pix src="/assets/bagsy-find-busy.jpg" alt="Finding ideas: a checklist of the steps being taken" width="780" height="1688" loading="lazy" data-zoom></div><div class="fp c"><img data-pix src="/assets/bagsy-find-ideas.jpg" alt="An idea card showing dates, total, budget bar and actions" width="780" height="1688" loading="lazy" data-zoom></div></div><div class="fan-cap"><span>Ask</span><span>Wait</span><span>Choose</span></div></div>
 </section>
 
 <section data-story class="snap prose" aria-labelledby="dt-h">
