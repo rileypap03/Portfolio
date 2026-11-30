@@ -618,6 +618,8 @@ html body .fanw{--fw:clamp(170px,17vw,240px)}
 html body .fanw{overflow:hidden;padding-bottom:8px}
 @media (max-width:700px){ html body .fanw{--fw:30vw} }
 html body .fan .fp img{border-radius:calc(var(--fw)*.14)!important;border:0!important}
+.bg-lab{margin:0 0 10px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;color:#A29E92}
+.bg-bags img{display:block;width:100%;height:auto;border-radius:0!important}
 </style>
 </head>
 <body>
@@ -647,7 +649,7 @@ html body .fan .fp img{border-radius:calc(var(--fw)*.14)!important;border:0!impo
 
 <section class="snp" aria-labelledby="snp-h">
 <h2 id="snp-h" class="snp-lab">At a glance</h2>
-<div class="snp-pts"><div class="snp-pt"><h3>The challenge</h3><p>Bank pots hold money and Splitwise settles up afterwards. Nothing helps a couple plan a trip, split the cost and stay on track before booking.</p></div><div class="snp-pt"><h3>My role</h3><p>Design lead and product owner. I set the direction, design system and principles and made every call. AI wrote the code.</p></div><div class="snp-pt"><h3>Key design decision</h3><p>Bagsy never moves money. Each person saves in their own bank, so the app is simple to trust and stays about planning together.</p></div><div class="snp-pt"><h3>The result</h3><p>An installable app on iPhone and Android, used by my partner and me. Next: 5 to 10 couples who aren’t us.</p></div></div>
+<div class="snp-pts"><div class="snp-pt"><h3>The challenge</h3><p>Bank pots hold money and Splitwise settles up afterwards. Nothing helps a couple plan a trip, split the cost and stay on track before booking.</p></div><div class="snp-pt"><h3>My role</h3><p>Design lead and product owner. I set the direction, design system and principles and made every call. AI wrote the code.</p></div><div class="snp-pt"><h3>Key design decision</h3><p>Bagsy never moves money. Each person saves in their own bank, so the app is simple to trust and stays about planning together.</p></div><div class="snp-pt"><h3>The result</h3><p>An installable app on iPhone and Android. Friends and family are now testing it and sending feedback from inside the app.</p></div></div>
 <div class="snp-more"><button type="button" class="snp-btn" data-story-toggle aria-expanded="false"><span class="snp-bt">Read the full story</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div>
 </section>
 <section data-story class="snap prose" aria-labelledby="ch-h">
@@ -687,20 +689,21 @@ html body .fan .fp img{border-radius:calc(var(--fw)*.14)!important;border:0!impo
 <section data-story class="snap prose" aria-labelledby="dt-h">
 <h2 id="dt-h" class="pr-h">The details that make it feel like a product</h2>
 <ul class="pr-list"><li><strong>Honest small print.</strong> “Recent fare”, “Bagsy’s estimate” and “may not include a hold bag” wherever a price appears.</li><li><strong>Haptics.</strong> A tick on controls, a double pulse when you log a saving, a firmer one when you delete.</li><li><strong>Motion with a purpose.</strong> The tab highlight glides, a surprise reveal unblurs the scene, and all of it respects Reduce Motion.</li></ul>
-<figure class="bg-wide" style="margin-top:24px"><div class="bg-bags"><img src="/assets/bagsy-bags.png" alt="Eight cream luggage characters with mustard straps: suitcase, backpack, duffel, hatbox, trunk, tote, satchel and bum bag" width="1728" height="216" loading="lazy"></div><figcaption style="font-size:13px;color:var(--muted)">Eight bags and six strap colours. Two people on a trip never get the same colour.</figcaption></figure>
+<figure class="bg-wide" style="margin-top:24px"><div class="bg-bags" style="display:grid;gap:clamp(16px,3vw,32px)">
+<div><p class="bg-lab">Pick a bag</p><img src="/assets/bagsy-bags-pick.png" alt="Eight luggage characters, each with a different strap colour: suitcase, backpack, duffel, hatbox, trunk, tote, satchel and bum bag" width="1728" height="216" loading="lazy"></div>
+<div><p class="bg-lab">Pick a strap colour</p><img src="/assets/bagsy-bags-straps.png" alt="The backpack in six strap colours: mustard, terracotta, sage, blue, pink and navy" width="1728" height="216" loading="lazy"></div>
+</div><figcaption style="font-size:13px;color:var(--muted)">People choose a bag and a strap colour instead of a photo. Two people on the same trip never get the same colour, so you can always tell whose part is whose.</figcaption></figure>
 </section>
 
 <section data-story class="snap prose" aria-labelledby="sh-h">
-<h2 id="sh-h" class="pr-h">What it shows about design teams</h2>
-<p class="pr-lead">The work moves from making things to deciding what’s good enough.</p>
-<p>With AI as the team, a design leader’s job doesn’t shrink. It concentrates. Setting guardrails up front, judging real screens on a real phone, and catching what’s plausible but wrong were the parts that mattered.</p>
-<p>Making things got cheap, so the scarce skills were taste, clear principles and knowing which trade-offs touch trust. That’s where I’d expect design teams to be heading too.</p>
+<h2 id="sh-h" class="pr-h">What I took from it</h2>
+<p>I didn’t do less design work. I did different work. Most of my time went on three things: setting up the design system before anything was built, checking every change on my own phone, and catching things that looked fine but weren’t, like prices showing in dollars or a heart button that didn’t do anything.</p>
+<p>It’s close to how I run a team. Agree the principles and the shared kit early, review real work rather than mock-ups, and spend my own time on the decisions that affect whether people trust the product.</p>
 </section>
 
 <section data-story class="snap prose pr-end" aria-labelledby="dn-h">
 <h2 id="dn-h" class="pr-h">What’s next</h2>
-<p class="pr-lead">Find out where it breaks for people who aren’t me.</p>
-<ul class="pr-list"><li><strong>More couples.</strong> Get 5 to 10 couples using it and watch where they get stuck.</li><li><strong>Decide together.</strong> Both people like or pass on ideas, and a match becomes the trip.</li><li><strong>Ideas inside each part.</strong> Restaurants for the dinner budget and days out for the tickets part, once you know where you’re going.</li></ul>
+<p class="pr-lead">Find out if it works for people who aren’t me.</p><ul class="pr-list"><li><strong>Honest feedback.</strong> I’ve added a “Send feedback” button in the app and asked friends and family to tell me two things: would they actually use it, and where did they get stuck. Each message comes straight to my inbox.</li><li><strong>Fix what they find.</strong> Confusing steps and broken bits come first, before any new features.</li><li><strong>Then decide together.</strong> Both people like or pass on trip ideas, and a match becomes the trip.</li></ul>
 </section>
 
 </article>
