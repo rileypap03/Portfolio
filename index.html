@@ -358,6 +358,8 @@ html body .b-made .gm-scr,html body .b-made .gm-scr.b{position:absolute;width:80
 html body .b-made .gm-scr{left:0;top:0;right:auto;bottom:auto}
 html body .b-made .gm-scr.b{left:auto;right:0;top:auto;bottom:0;filter:brightness(.9)}
 @media (max-width:900px){html body .b-made .gm-stage{justify-content:center!important;padding:8px 0 32px 20px!important}html body .b-made .gm-pair{margin-right:-60px}}
+/* phone glow sits inside the stage and fades out before its edges, so there's no hard line where the stage starts */
+html body .b-stage.ph2::before{top:0;bottom:0;left:-5%;width:110%;aspect-ratio:auto;transform:none;background:radial-gradient(closest-side at 50% 58%,var(--glow,rgba(255,255,255,.2)),transparent 100%)}
 </style>
 <style>/* Flutter card: own colour, not the accent; grain and glow like the other cards */
 html body .fl{background-color:#1B2230!important;color:#F2EFE6!important;background-image:var(--grain),radial-gradient(55% 70% at 72% 30%,rgba(140,165,210,.28),transparent 70%),radial-gradient(60% 80% at 0% 100%,#0b0e15,transparent 70%)!important;background-size:180px 180px,auto,auto!important}
