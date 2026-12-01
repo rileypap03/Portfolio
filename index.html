@@ -350,7 +350,14 @@ html body .fl .fl-stage{padding:0!important}
 html body .fl-stage img{border-radius:0!important}
 @media (max-width:900px){html body .fl .fl-stage{padding:0!important}}
 @media (max-width:900px){html body .b-stage.ph3{padding-top:70px!important;height:auto!important}html body .b-stage.ph3 .b-ph.l{margin-bottom:calc(var(--w)*-.35)!important}html body .b-stage.ph3 .b-ph.r{margin-bottom:calc(var(--w)*-.35)!important}html body .b-stage.ph3 .b-ph.r2{margin-bottom:calc(var(--w)*-.35)!important}}
-@media (min-width:901px){html body .b-made .b-card.gm .gm-stage{flex:1 1 auto!important;height:auto!important;min-height:340px!important}html body .b-made .gm-scr{width:70%;top:64px}html body .b-made .gm-scr.b{top:230px;bottom:auto;width:66%}}
+/* game card: same frame as the Leadership Loop tablet beside it, so both line up top and bottom at any width */
+html body .b-made .gm-stage{display:flex!important;align-items:center!important;justify-content:flex-end!important;height:auto!important;min-height:0!important;flex:1 1 auto!important;padding:24px 0 32px 24px!important;overflow:hidden}
+html body .b-made .gm-pair{position:relative;width:min(100%,560px);margin-right:-60px;aspect-ratio:4/3;padding:10px;box-sizing:content-box;flex:none}
+@media (min-width:901px){html body .b-made .gm-pair{width:calc(min(100%,560px) - 20px)}html body .b-made .lp-stage,html body .b-made .gm-stage{align-items:flex-end!important}}
+html body .b-made .gm-scr,html body .b-made .gm-scr.b{position:absolute;width:80%;padding:8px;filter:none}
+html body .b-made .gm-scr{left:0;top:0;right:auto;bottom:auto}
+html body .b-made .gm-scr.b{left:auto;right:0;top:auto;bottom:0;filter:brightness(.9)}
+@media (max-width:900px){html body .b-made .gm-stage{justify-content:center!important;padding:8px 0 32px 20px!important}html body .b-made .gm-pair{margin-right:-60px}}
 </style>
 <style>/* Flutter card: own colour, not the accent; grain and glow like the other cards */
 html body .fl{background-color:#1B2230!important;color:#F2EFE6!important;background-image:var(--grain),radial-gradient(55% 70% at 72% 30%,rgba(140,165,210,.28),transparent 70%),radial-gradient(60% 80% at 0% 100%,#0b0e15,transparent 70%)!important;background-size:180px 180px,auto,auto!important}
@@ -419,7 +426,7 @@ html body .fl .go{--pill:var(--accent)!important;--on:#120A05!important;color:#F
 </a>
 <div class="b-card gm">
 <div class="txt"><span class="mono">Side project · with my son</span><h3>A platform game we made together</h3><p>Shared with the neighbours as a web app, so they can challenge each other on a shared leaderboard.</p></div>
-<div class="b-stage gm-stage"><div class="gm-scr"><img data-pix src="/assets/game-day-hud.jpg" alt="A daytime level from the platform game my son and I built"></div><div class="gm-scr b"><img data-pix src="/assets/game-nether-hud.jpg" alt="A Nether level from the same game"></div></div>
+<div class="b-stage gm-stage"><div class="gm-pair"><div class="gm-scr"><img data-pix src="/assets/game-day-hud.jpg" alt="A daytime level from the platform game my son and I built"></div><div class="gm-scr b"><img data-pix src="/assets/game-nether-hud.jpg" alt="A Nether level from the same game"></div></div></div>
 </div>
 </div>
 </section>
