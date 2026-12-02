@@ -699,7 +699,7 @@ html body .fan .fp img{border-radius:calc(var(--fw)*.14)!important;border:0!impo
 <h2 id="dt-h" class="pr-h">The details that make it feel like a product</h2>
 <ul class="pr-list"><li><strong>Written like a person, not a bank.</strong> It should sound like a message from someone at home or a mate on WhatsApp: “Did £50 go in?”, not “Confirm your contribution”. It started as an app for me and my family, so the words sound like us. The friends-and-family feedback will tell me if that works for people who don’t know me.</li><li><strong>Honest small print.</strong> “Recent fare”, “Bagsy’s estimate” and “may not include a hold bag” wherever a price appears.</li><li><strong>Easy to read.</strong> Text and colours pass WCAG AA contrast checks, text follows the size you’ve set on your phone, and status shows as a label (Packed, Behind) as well as a colour. Each person’s progress bars use their own strap colour.</li><li><strong>Haptics.</strong> A tick on controls, a double pulse when you log a saving, a firmer one when you delete.</li><li><strong>Motion with a purpose.</strong> The tab highlight glides, a surprise reveal unblurs the scene, and all of it respects Reduce Motion.</li></ul>
 <div class="fanw" style="margin-top:24px"><div class="fan"><div class="fp a"><img data-pix src="/assets/bagsy-pick1.jpg" alt="Picking a bag: eight luggage characters to choose from, with the trunk selected" loading="lazy"></div><div class="fp b"><img data-pix src="/assets/bagsy-trip.jpg" alt="A trip where each person is shown by their own bag: Paul’s trunk and Ines’s satchel" loading="lazy"></div><div class="fp c"><img data-pix src="/assets/bagsy-pick2.jpg" alt="Changing the strap colour to sage: every bag in the picker turns green" loading="lazy"></div></div><div class="fan-cap"><span>Pick a bag</span><span>Your bags on the trip</span><span>Pick a strap colour</span></div></div>
-<p style="margin-top:20px;font-size:13px;color:var(--muted)">People choose a bag and a strap colour instead of a photo. Two people on the same trip never show the same colour, so you can always tell whose part is whose.</p>
+<p class="cap" style="margin-top:20px">People choose a bag and a strap colour instead of a photo. Two people on the same trip never show the same colour, so you can always tell whose part is whose.</p>
 </section>
 
 <section data-story class="snap prose" aria-labelledby="sh-h">
@@ -879,5 +879,19 @@ class Component extends DCLogic {
 }
 </script>
 <script src="/dc.js"></script>
+<style id="consistency">/* consistency pass, 2 Dec 2026: the same rules on every case study */
+/* lists get the same space after them as a paragraph does, so the next paragraph doesn't sit on the last bullet */
+html body .pr-list,html body .pr-steps,html body .ts-list{margin-bottom:24px}
+html body .pr-list:last-child,html body .pr-steps:last-child,html body .ts-list:last-child{margin-bottom:0}
+/* one bullet list style: body size, same line height, gap and grey markers */
+html body .ts-list{font-size:var(--fs-b);line-height:1.6;gap:10px;padding-left:1.1em}
+html body .ts-list li::marker{color:inherit}
+/* small labels are always IBM Plex Mono */
+html body p.mono{font-family:'IBM Plex Mono',ui-monospace,monospace!important}
+html body .bg-two li{line-height:1.5}
+html body .bg-two h3{font-family:'IBM Plex Mono',ui-monospace,monospace!important;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+/* captions under images and quotes: mono 13px, one colour */
+html body .cq figcaption,html body .fig figcaption,html body .ut-row figcaption,html body .bg-ph figcaption,html body .snp-ph2 figcaption,html body .cap{font-family:'IBM Plex Mono',ui-monospace,monospace!important;font-size:13px!important;line-height:1.5!important;letter-spacing:.02em;color:var(--muted)!important}
+</style>
 </body>
 </html>
