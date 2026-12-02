@@ -770,6 +770,23 @@ nav.blk.nx-fl{--bg:#1B2230!important;--panel:#1B2230!important;--ink:#F2EFE6!imp
 nav.blk.nx-fl a{color:#F2EFE6!important}
 </style>
 
+<style id="rhythm">
+/* one rhythm for every case study: same space above each heading, no stray dividers inside the story */
+html body article section[data-story].snap.prose{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].snap.prose.pr-end{padding-bottom:56px!important}
+html body article section[data-story].snap.prose>.pr-h:first-child{margin-top:0!important}
+html body article section[data-story].jx,html body article section[data-story].her{border-top:0!important;margin-top:72px!important;padding-top:0!important}
+html body article section[data-story].jx>h2,html body article section[data-story].jx .pr-h{margin-top:0!important}
+html body article section[data-story].pr-media{margin-top:48px!important}
+html body article section[data-story].cq{padding-top:72px!important;padding-bottom:0!important}
+html body article section[data-story].bg-strip{margin-top:40px!important}
+@media (max-width:700px){
+html body article section[data-story].snap.prose{padding-top:56px!important}
+html body article section[data-story].jx,html body article section[data-story].her{margin-top:56px!important}
+html body article section[data-story].cq{padding-top:56px!important}
+html body article section[data-story].pr-media{margin-top:40px!important}
+}
+</style>
 </head>
 <body>
 <div id="dc-root"></div>
@@ -779,7 +796,7 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 <a class="skip" href="#main">Skip to content</a>
 <input type="checkbox" id="mnav" class="mnav-t" aria-hidden="true" tabindex="-1">
 <header class="b-top"><div class="b-wrap"><a class="b-name" href="/">Paul Riley<i aria-hidden="true"></i></a><nav class="b-nav" aria-label="Main"><a class="lz hide-s" href="/#work">Work</a><a class="lz hide-s" href="/#lead">How I lead</a><a class="lz" href="/#contact">Let’s talk</a><a class="lz cv" href="/cv">CV</a><label class="b-menu" for="mnav"><span class="m-o">Menu</span><span class="m-c">Close</span></label></nav></div></header>
-<div class="mnav" aria-label="Menu"><nav class="mnav-l"><a href="/#work">Work</a><a href="/#lead">How I lead</a><a href="/#contact">Let’s talk</a><a href="/cv">CV</a></nav><div class="mnav-c"><a href="mailto:rileypap03@gmail.com">Email</a><span>·</span><a href="https://www.linkedin.com/in/-paulriley" target="_blank" rel="noopener">LinkedIn</a></div><a class="mnav-f" href="/flutter-uki"><span><small>Latest</small><b>Growing a team to support 28 squads</b></span><i aria-hidden="true">→</i></a></div>
+<div class="mnav" aria-label="Menu"><nav class="mnav-l"><a href="/#work">Work</a><a href="/#lead">How I lead</a><a href="/#contact">Let’s talk</a><a href="/cv">CV</a></nav><div class="mnav-c"><a href="mailto:rileypap03@gmail.com">Email</a><span>·</span><a href="https://www.linkedin.com/in/-paulriley" target="_blank" rel="noopener">LinkedIn</a></div></div>
 
 <article id="main" tabindex="-1" style="outline: none">
 
@@ -787,16 +804,16 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 <div style="display: flex; flex-direction: column; gap: 24px; padding: clamp(48px, 6vw, 96px) 20px 56px">
 <p style="margin: 0; font-size: 13px; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em"><span aria-hidden="true" style="width: 8px; height: 8px; background: var(--accent)"></span>Case study · Betfair · 2018–2023</p>
 <h1 data-reveal="r1" data-in="{{rv.r1}}" style="margin: 0; font-family: 'Geist', sans-serif; font-weight: 400; font-size: var(--fs-d); line-height: 1.0; letter-spacing: -0.02em; max-width: 1280px"><span class="w" style="--i:0">Transforming</span> <span class="w" style="--i:1">Betfair</span> <span class="w" style="--i:2">on</span> <span class="w" style="--i:3">a</span> <span class="w" style="--i:4">new</span> <span class="w" style="--i:5">platform</span></h1>
-<p class="cs-sub">We set out to build a home for sports fans. Customers already had one.</p>
+<p class="cs-sub">Making the case to shareholders, then rebuilding the app customers use today.</p>
 <p style="margin: 0; max-width: 900px; font-family: 'Geist', sans-serif; font-size: var(--fs-2); line-height: 1.25; letter-spacing: -0.02em">Betfair’s platform couldn’t take new features, so we rebuilt it. I led design for five years, from the pitch to shareholders to a rollout tested with customers almost every week. The biggest decision was what to drop.</p>
 </div>
-<div class="sum" role="list" aria-label="Summary"><div role="listitem"><b>18</b><span>designers at peak, up from 6, including contractors</span></div><div role="listitem"><b>5 <small>years</small></b><span>of near-weekly testing with customers</span></div><div role="listitem"><b>94%</b><span>team retention over five years</span></div></div>
+<div class="sum" role="list" aria-label="Summary"><div role="listitem"><b>1 <small>platform</small></b><span>shared across Flutter UK and Ireland: Sky Bet is on it, Paddy Power is moving over</span></div><div role="listitem"><b>4.7</b><span>out of 5 on the UK App Store, from more than 100,000 ratings</span></div><div role="listitem"><b>94%</b><span>team retention over five years</span></div></div>
 </section>
 
 <section class="snp" aria-labelledby="snp-h">
 <h2 id="snp-h" class="snp-lab">At a glance</h2>
 <div class="snp-screens fanw" style="height:auto;background:transparent;border:0;display:block;padding:0"><div class="fan"><div class="fp a"><img data-pix src="/assets/6cd92fb547621483ddd950585ea28355.jpg" alt="Old Betfair Sportsbook app race card" loading="lazy"></div><div class="fp b"><img data-pix src="/assets/23dd02657fad85c4266d3932719238ec.jpg" alt="Rebuilt Betfair app home" loading="lazy"></div><div class="fp c"><img data-pix src="/assets/1ee3ecc0cc5a16dc02942aa3634402df.jpg" alt="Betfair app home today" loading="lazy"></div></div><div class="fan-cap"><span style="--d:#8A867B">Betfair, 2018</span><span style="--d:#F2B92C">Rebuilt, 2023</span><span style="--d:#FF6A2B">Betfair today</span></div></div>
-<div class="snp-pts"><div class="snp-pt"><h3>The challenge</h3><p>Rebuild an app whose platform could no longer take new features.</p></div><div class="snp-pt"><h3>My role</h3><p>Led the sports design team, grew it from 6 to 18, and owned design direction for the programme.</p></div><div class="snp-pt"><h3>Key design decision</h3><p>Testing showed fans already had homes for scores and stats, so we kept what worked and made Betfair yellow a deliberate accent.</p></div><div class="snp-pt"><h3>The result</h3><p>The platform became Flutter’s global sportsbook platform, and 94% of the team stayed over five years.</p></div></div>
+<div class="snp-pts"><div class="snp-pt"><h3>The challenge</h3><p>Rebuild an app whose platform could no longer take new features.</p></div><div class="snp-pt"><h3>My role</h3><p>Led the sports design team, grew it from 6 to 18, and owned design direction for the programme.</p></div><div class="snp-pt"><h3>Key design decision</h3><p>Testing showed fans already had homes for scores and stats, so we kept what worked and made Betfair yellow a deliberate accent.</p></div><div class="snp-pt"><h3>The result</h3><p>It became the shared platform for Flutter UK and Ireland, and 94% of the team stayed over five years.</p></div></div>
 <div class="snp-more"><button type="button" class="snp-btn" data-story-toggle aria-expanded="false"><span class="snp-bt">Read the full story</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div>
 </section>
 
@@ -817,7 +834,7 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 
 <section data-story class="snap prose" aria-labelledby="ap-h">
 <h2 id="ap-h" class="pr-h">The approach</h2>
-<ol class="pr-steps"><li><h3>Make the case</h3><p>Our CEO brought back a model from Meta: people use products leaning forward, leaning back or on the go. I used app data to map when customers were in each mode, and led three pitch films that won backing from shareholders and the executive team. At the town hall, the response was “why aren’t we doing this now?”</p></li><li><h3>Design end to end</h3><p>Workshops with Gaming and Customer teams, and patterns from banking and fintech apps for a clean, trustworthy feel.</p></li><li><h3>Test with real customers</h3><p>We tested with Betfair customers almost every week from 2018, on a working app on their own phones, then released to groups of customers, pausing whenever results surprised us.</p></li><li><h3>Adapt the strategy</h3><p>Partway through, new leadership reset the direction: a product closer to the one customers knew, with a refreshed UX and UI and a stable base to build on.</p></li></ol>
+<ol class="pr-steps"><li><h3>Make the case</h3><p>Our CEO brought back a model from Meta: people use products leaning forward, leaning back or on the go. I used app data to map when customers were in each mode, and led three pitch films that won backing from shareholders and the executive team. At the town hall, the response was “why aren’t we doing this now?”</p></li><li><h3>Design end to end</h3><p>Workshops with Gaming and Customer teams, and patterns from banking and fintech apps for a clean, trustworthy feel.</p></li><li><h3>Test with real customers</h3><p>We tested with Betfair customers almost every week from 2018, on a working app on their own phones, then released to customer cohorts, pausing whenever results surprised us.</p></li><li><h3>Adapt the strategy</h3><p>Partway through, new leadership reset the direction: a product closer to the one customers knew, with a refreshed UX and UI and a stable base to build on.</p></li></ol>
 </section>
 
 <section data-story class="snap pr-media" aria-label="Pitch films and customer testing">
@@ -862,7 +879,7 @@ nav.blk.nx-fl a{color:#F2EFE6!important}
 
 <section data-story class="snap prose" aria-labelledby="kr-h">
 <h2 id="kr-h" class="pr-h">Results</h2>
-<dl class="pr-res"><div><dt>2020</dt><dd>The platform we built on was chosen as Flutter’s global sportsbook platform for all its betting brands.</dd></div><div><dt>4.7 / 5</dt><dd>For the Betfair Sports app on the UK App Store, from more than 100,000 ratings.</dd></div><div><dt>18</dt><dd>Designers in the sports team at peak, up from 6, including contractors.</dd></div><div><dt>94%</dt><dd>Team retention over five years.</dd></div></dl><ul class="pr-list"><li>Set the design direction for a shared platform that Sky Bet later moved onto.</li><li>A stable, familiar product to build on, with cleaner layouts and a brand used with purpose.</li></ul>
+<dl class="pr-res"><div><dt>2024</dt><dd>Sky Bet started moving onto the platform we built, making it Flutter UK and Ireland’s shared platform. Paddy Power is moving over next.</dd></div><div><dt>4.7 / 5</dt><dd>For the Betfair Sports app on the UK App Store, from more than 100,000 ratings.</dd></div><div><dt>18</dt><dd>Designers in the sports team at peak, up from 6, including contractors.</dd></div><div><dt>94%</dt><dd>Team retention over five years.</dd></div></dl><ul class="pr-list"><li>Set the design direction for a shared platform that Sky Bet later moved onto.</li><li>A stable, familiar product to build on, with cleaner layouts and a brand used with purpose.</li></ul>
 </section>
 
 <section data-story class="snap prose" aria-labelledby="wl-h">
@@ -1132,5 +1149,18 @@ class Component extends DCLogic {
 }
 </script>
 <script src="/dc.js"></script>
+<style id="consistency">/* consistency pass, 2 Dec 2026: the same rules on every case study */
+/* lists get the same space after them as a paragraph does, so the next paragraph doesn't sit on the last bullet */
+html body .pr-list,html body .pr-steps,html body .ts-list{margin-bottom:24px}
+html body .pr-list:last-child,html body .pr-steps:last-child,html body .ts-list:last-child{margin-bottom:0}
+/* one bullet list style: body size, same line height, gap and grey markers */
+html body .ts-list{font-size:var(--fs-b);line-height:1.6;gap:10px;padding-left:1.1em}
+html body .ts-list li::marker{color:inherit}
+/* small labels are always IBM Plex Mono */
+html body p.mono{font-family:'IBM Plex Mono',ui-monospace,monospace!important}
+html body .bg-two h3{font-family:'IBM Plex Mono',ui-monospace,monospace!important;font-size:13px;font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--muted)}
+/* captions under images and quotes: mono 13px, one colour */
+html body .cq figcaption,html body .fig figcaption,html body .ut-row figcaption,html body .bg-ph figcaption,html body .snp-ph2 figcaption,html body .cap{font-family:'IBM Plex Mono',ui-monospace,monospace!important;font-size:13px!important;line-height:1.5!important;letter-spacing:.02em;color:var(--muted)!important}
+</style>
 </body>
 </html>
