@@ -42,8 +42,9 @@ img{max-width:100%}
 .b-top{position:sticky;top:0;z-index:10;background:rgba(14,15,13,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .b-top .b-wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
 .b-name{font-family:'Young Serif',Georgia,serif;font-weight:400;font-size:24px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:0;text-decoration:none}
-.b-name i{display:inline-block;width:.26em;height:.26em;margin-left:.08em;background:var(--accent);animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+.b-name i{display:inline-block;width:.26em;height:.26em;margin-left:.08em;background:var(--accent);transform-origin:left bottom;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.b-name:hover i,.b-name:focus-visible i{transform:scale(1.7)}
+@media (prefers-reduced-motion:reduce){.b-name i{transition:none}}
 .b-nav{display:flex;gap:6px}
 .b-nav a{text-decoration:none;font-size:15px;padding:10px 16px;border-radius:999px;border:1px solid var(--rule);white-space:nowrap}
 .b-nav a.cv{background:var(--accent);border-color:var(--accent);color:#120A05;font-weight:600;--lz:var(--ink)}
@@ -387,7 +388,7 @@ html body .fl .go{--pill:var(--accent)!important;--on:#120A05!important;color:#F
 <main id="top" class="b-wrap">
 <section class="b-hero">
 <span class="b-eyebrow mono">Design leader, London</span>
-<h1>I build design teams and lead products through <span>big change.</span></h1>
+<h1>I build design teams and lead products through big change.</h1>
 <div class="b-sub"><p><b>Design leader.</b> 20 years in digital product, 11 leading design for betting products used by millions at Betfair, Sky Bet and Flutter. They’re regulated and real-money, so trust and customer safety are part of every brief. <b>Now leading design for Customer at Flutter UKI, building the team and bringing AI into our workflows to support 28 squads.</b></p></div>
 </section>
 
@@ -400,22 +401,22 @@ html body .fl .go{--pill:var(--accent)!important;--on:#120A05!important;color:#F
 </div>
 
 
-<div class="b-label" id="work"><h2>Selected work</h2><span class="mono">01–04</span></div>
+<div class="b-label" id="work"><h2>Selected work</h2></div>
 <div class="b-proj">
 <a class="b-card wide sky" href="/sky-bet">
-<div class="txt"><span class="mono">01 · Sky Bet · 2024–25</span><h3>Moving 9 million customers onto a shared platform</h3><p class="hook">Moving the group’s largest brand onto Betfair’s platform in 18 months, so every brand could ship features faster.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
+<div class="txt"><span class="mono">Sky Bet · 2024–25</span><h3>Moving 9 million customers onto a shared platform</h3><p class="hook">Moving the group’s largest brand onto Betfair’s platform in 18 months, so every brand could ship features faster.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
 <div class="b-stage ph2"><div class="b-ph l"><video muted loop playsinline preload="metadata" poster="/assets/skybet-home-poster-v2.jpg" aria-label="Scrolling the Sky Bet home screen today"><source src="/assets/skybet-home-v2.mp4" type="video/mp4"></video></div><div class="b-ph r"><img data-pix src="/assets/b53602d3d28b8a37ce35f3e8d3a32973.jpg" alt="Sky Bet football today"></div></div>
 </a>
 <a class="b-card wide bgy" href="/bagsy">
-<div class="txt"><span class="mono">02 · Bagsy · 2026</span><h3>Planning a trip together without touching anyone’s money</h3><p class="hook">A trip-savings app for couples, shipped with AI as my team.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
+<div class="txt"><span class="mono">Bagsy · 2026</span><h3>Planning a trip together without touching anyone’s money</h3><p class="hook">A trip-savings app for couples, shipped with AI as my team.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
 <div class="b-stage ph2"><div class="b-ph l"><img data-pix src="/assets/bagsy-trips.jpg" alt="Bagsy Trips tab: an upcoming trip to Tenerife with savings progress"></div><div class="b-ph r"><img data-pix src="/assets/bagsy-find-ideas.jpg" alt="Bagsy holiday finder: Madeira for £567 each with a monthly saving"></div></div>
 </a>
 <a class="b-card bf" href="/betfair">
-<div class="txt"><span class="mono">03 · Betfair · 2018–23</span><h3>Transforming Betfair on a new platform</h3><p class="hook">Making the case to shareholders, then rebuilding the app customers use today.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
+<div class="txt"><span class="mono">Betfair · 2018–23</span><h3>Transforming Betfair on a new platform</h3><p class="hook">Making the case to shareholders, then rebuilding the app customers use today.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
 <div class="b-stage ph2" style="padding-top:28px"><div class="b-ph l"><video muted loop playsinline preload="metadata" poster="/assets/betfair-home-poster-v2.jpg" aria-label="Scrolling the Betfair home screen today"><source src="/assets/betfair-home-v2.mp4" type="video/mp4"></video></div><div class="b-ph r"><img data-pix src="/assets/61b68ed41cfe22e32bda825857451785.jpg" alt="Betfair featured football today"></div></div>
 </a>
 <a class="b-card fl" href="/flutter-uki">
-<div class="txt"><span class="mono">04 · Flutter UKI · 2025–now</span><h3>Growing a team to support 28 squads</h3><p class="hook">Four designers became nine, with an emphasis on customer safety.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
+<div class="txt"><span class="mono">Flutter UKI · 2025–now</span><h3>Growing a team to support 28 squads</h3><p class="hook">Four designers became nine, with an emphasis on customer safety.</p><span class="go"><i aria-hidden="true">→</i><b>View project</b></span></div>
 <div class="b-stage fl-stage"><img data-pix src="/assets/team-prioritise.jpg" alt="Designers and product managers sorting ideas by impact and effort at a workshop" loading="lazy"></div>
 </a>
 </div>
